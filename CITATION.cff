@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it and the original dataset.
+title: MOOSY-32 Extra Trees vs Random Forest reproduction
+authors:
+  - name: Ruppikha
+license: MIT
+references:
+  - type: data
+    title: MOOSY-32 e-Nose Dataset for Prostate Cancer Assessment
+    authors:
+      - family-names: Talens
+      - family-names: Pelegri-Sebastia
+      - family-names: Sogorb
+      - family-names: Ruiz
+    doi: 10.5281/zenodo.21699350
